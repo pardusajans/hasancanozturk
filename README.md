@@ -1,4 +1,6 @@
-# hasancanozturk.com
+# hasancanozturk
+
+Canlı: https://hasancanozturk.vercel.app
 
 Hasan Can Öztürk'ün eski WordPress sitesinin (hatancan.com / "Benim Blog") **Next.js 16 + React 19 + TypeScript** ile yeniden yazılmış hâlidir.
 
@@ -21,12 +23,11 @@ npm run build    # üretim build'i
 
 ## Vercel'e Dağıtım
 
-Proje sıfır yapılandırma ile Vercel'de çalışır:
+Deploy otomatiktir: `main` branch'ine her push, GitHub Actions (`vercel` CLI) ile production'a yayınlanır. Vercel projesi `hasancanozturk` adıyla bağlıdır; `VERCEL_TOKEN` Actions secret'ı olarak saklanır.
 
-1. Bu repo'yu (private) Vercel hesabınıza bağlayın (`Import Project`).
-2. Framework otomatik olarak **Next.js** olarak algılanır; Build/Run ayarlarına dokunmanıza gerek yok.
-3. Alan adı olarak `hasancanozturk.com` ekleyin ve DNS'i Vercel'e yönlendirin (A kaydı `76.76.21.21`, CNAME `cname.vercel-dns.com`).
-4. Domain Vercel'de kesinleşince ortam değişkeni olarak `NEXT_PUBLIC_SITE_URL=https://hasancanozturk.com` tanımlayın (SEO/canonical için; tanımlanmazsa zaten bu değer varsayılır).
+Site `https://hasancanozturk.vercel.app` adresinde yayınlanır ve `SITE_URL` varsayılan olarak budur (canonical, sitemap, RSS ve OG etiketleri bu adresi kullanır).
+
+İleride özel bir alan adı alınırsa: Vercel → Settings → Domains'e ekleyin, ardından Vercel ortam değişkeni olarak `NEXT_PUBLIC_SITE_URL=https://yeni-domain.com` tanımlayıp yeniden deploy alın.
 
 Not: Yorum sistemi, eski sitede hiç kullanılmadığı (0 yorum) için taşınmadı. İletişim formu (Contact Form 7) yerine statik e-posta + sosyal bağlantılar kullanılmaktadır.
 

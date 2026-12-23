@@ -21,7 +21,8 @@ export type Page = {
 export const POSTS = postsData as Post[];
 export const PAGES = pagesData as Page[];
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://hasancanozturk.com';
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://hasancanozturk.vercel.app';
 export const SITE_NAME = 'Hasan Can Öztürk';
 export const SITE_DESCRIPTION =
   'Hasan Can Öztürk’ün kişisel sitesi — teknoloji notları, denemeler ve şiirler.';
